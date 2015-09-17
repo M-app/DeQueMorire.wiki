@@ -1,0 +1,1 @@
+Es un programa que dice de que vas a morir, solo tienes que ingresar un número del 1 al 5.
